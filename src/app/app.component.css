@@ -1,0 +1,17 @@
+.app-root {
+  max-width: 820px;
+  margin: 20px auto;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.add-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.add-form input[type='date'] {
+  width: 140px;
+}
+.add-form input,
+.add-form button {
+  padding: 8px;
+}
